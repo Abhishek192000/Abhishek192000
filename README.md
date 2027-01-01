@@ -1,48 +1,54 @@
-```text
-=============================================================================
-   ___   ___    _  _ ___ ____  _  _ ___ _  _    _  _  _ ___  _    _ 
+# Hi, I'm Abhishek Kadli 👋
 
-  |__] |___]   |_/  |__  |___ |__|  |  |_/     |_/  |_| |__] |    | 
-  |__] |  \_   | \_ |___ |    |  |  |  | \_    | \_ | | |__] |___ | 
-                                                                    
-=============================================================================
- [👤 STATUS]   Network Security Engineer -> Azure Cloud Admin & DevSecOps
- [📍 LOCATION] Bengaluru, India | Active AZ-104 Infrastructure Engineer
- [🎯 FOCUS]    Automating Secure Hybrid Networks, Hub-Spoke Mesh, NVA Firewalls
-=============================================================================
-```
+*Microsoft Certified: Azure Administrator Associate (AZ-104)*
 
-## 📟 SYSTEM MAIN_MENU
+I have nearly 3 years of experience in network security support, and I'm moving into Azure cloud operations. I build Azure labs, break them on purpose, find the cause and write down the fix.
 
-### 📁 01_INFRASTRUCTURE_AS_CODE & ROUTING
-*   **[Bicep Engine]** ➔ Deployed a comprehensive **183-line central firewall ecosystem** natively to Azure when portal boundaries failed.
-*   **[Core Target]** ➔ `Azure-NetDevOps-Security-Suite/01_Enterprise_Secure_Landing_Zone`
-*   **[Architecture Logs]** ➔ [Read My Complete Technical Design Journal on DEV.to](https://dev.to)
+📍 Bengaluru, India
 
-### 📁 02_NETWORKING & PERIMETER SECURITY
-*   **[Security Layer]** ➔ Integrated **Palo Alto VM-Series NVAs** and **Prisma Access** environments with custom Layer-3 User-Defined Routes (`UDR 0.0.0.0/0`).
-*   **[Core Target]** ➔ `Azure-NetDevOps-Security-Suite/03_PaloAlto_NVA_Cloud_Perimeter`
-*   **[Architecture Logs]** ➔ [Read My Complete Technical Design Journal on DEV.to](https://dev.to)
+## How I work
 
-### 📁 03_ZERO_TRUST STORAGE ISOLATION
-*   **[Data Perimeter]** ➔ Locked down public endpoints on PaaS data layers, provisioning **Private Endpoints** and internal split-brain routing zones via custom Private DNS.
-*   **[Core Target]** ➔ `Azure-NetDevOps-Security-Suite/04_AZ104_PaaS_Storage_Isolation`
-*   **[Architecture Logs]** ➔ [Read My Complete Technical Design Journal on DEV.to](https://dev.to)
+mermaid
+flowchart LR
+    A[Build] --> B[Break]
+    B --> C[Find the cause]
+    C --> D[Fix]
+    D --> E[Document]
+    E --> A
 
-### 📁 04_OBSERVABILITY & LOG INCIDENTS
-*   **[Diagnostics Engine]** ➔ Engineered centralized log ingestion pipelines inside Log Analytics Workspaces using **Kusto Query Language (KQL)** to isolate 502 Bad Gateway drops.
-*   **[Core Target]** ➔ `Azure-NetDevOps-Security-Suite/07_AZ104_Monitoring_LogAnalytics_KQL`
-*   **[Architecture Logs]** ➔ [Read My Complete Technical Design Journal on DEV.to](https://dev.to)
 
----
+## Projects
 
-## ⚡ LIVE REPOSITORY PERFORMANCE METRICS
-<div align="center">
-  <img src="https://vercel.app" alt="Abhishek's GitHub Metrics" width="48%" />
-  <img src="https://vercel.app" alt="Abhishek's Code Analytics" width="48%" />
-</div>
+### 🔗 [Azure Integration Portfolio](https://github.com/Abhishek192000/Azure-Integration-Portfolio)
 
----
-<div align="center">
-  <code>🔒 System Operational Integrity Verified — Connection Secure</code>
-</div>
+Logic Apps, Service Bus and Azure Functions labs, with screenshots, incident reports and runbooks.
+
+### 🛡️ [Azure NetDevOps Security Suite](https://github.com/Abhishek192000/Azure-NetDevOps-Security-Suite)
+
+Seven labs: hub-and-spoke network, Azure Firewall, Palo Alto VM-Series, Private Endpoints, VM Scale Sets, Azure Policy and KQL monitoring.
+
+## Skills
+
+| Area | Tools |
+| --- | --- |
+| Azure | Virtual Networks, RBAC, Azure Policy, Storage, VM Scale Sets |
+| Integration | Logic Apps, Service Bus, Azure Functions |
+| Monitoring | Azure Monitor, Log Analytics, KQL |
+| Automation | Terraform, Bicep, GitHub Actions |
+| Network security | Palo Alto Networks, Prisma Access, routing |
+
+## Articles
+
+- [Real-time log diagnostics with KQL](https://dev.to/abhishek_kadlii_9ef4ca8bc/finding-the-needle-in-the-cloud-haystack-real-time-observability-log-diagnostics-with-kql-328j)
+- [Stopping rogue deployments with Azure Policy](https://dev.to/abhishek_kadlii_9ef4ca8bc/stopping-rogue-deployments-how-i-programmed-azure-api-guardrails-to-protect-the-cloud-wallet-340m)
+- [Locking down storage without breaking the app](https://dev.to/abhishek_kadlii_9ef4ca8bc/the-underground-tunnel-how-i-locked-down-enterprise-storage-without-breaking-the-app-2lcg)
+
+## Where I'm heading
+
+- *Now:* finishing 10 Azure integration labs
+- *Next:* Terraform and CI/CD automation
+- *Long term:* cloud architect, sharing what I learn with the community
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/abhishek-kadli-473395215/)
