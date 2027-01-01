@@ -8,13 +8,7 @@ I have nearly 3 years of experience in network security support, and I'm moving 
 
 ## How I work
 
-mermaid
-flowchart LR
-    A[Build] --> B[Break]
-    B --> C[Find the cause]
-    C --> D[Fix]
-    D --> E[Document]
-    E --> A
+🔨 Build → 💥 Break → 🔍 Find the cause → 🔧 Fix → 📝 Document → 🔁 Repeat
 
 
 ## Projects
